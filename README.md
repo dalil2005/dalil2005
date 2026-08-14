@@ -1,28 +1,140 @@
-<h1 align="center">Hi 👋, I'm kaddour cherif zakaria dalil</h1>
-<h3 align="center">Full-Stack Web Developer (PHP • JS • SQL •••) | Graphic Designer | CS Engineering Student (AI Specialization) Work section:</h3>
+<div align="center">
+  
+  <!-- Banner (optional - replace with your own later) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Kaddour%20Cherif%20Zakaria%20Dalil&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Graphic%20Designer%20%7C%20AI%20Student&descAlignY=55&descSize=14" width="100%"/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dalil2005&label=Profile%20views&color=0e75b6&style=flat" alt="dalil2005" /> </p>
+  <h1>👋 Hi, I'm <span style="color:#00d4ff">Zakaria Dalil</span></h1>
+  
+  <h3>Full-Stack Web Developer • Graphic Designer • CS Engineering Student (AI)</h3>
+  
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=dalil2005&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat&logo=github" />
+    <img src="https://img.shields.io/badge/Location-Algeria-blue?style=flat&logo=googlemaps" />
+  </p>
 
-- I'm currently working on: Client websites & web applications [ONME Creative Agency](https://github.com/dalil2005/onme-web)
+  <!-- Typing animation -->
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Building+beautiful+web+experiences;Full-Stack+Developer+(PHP+%7C+JS+%7C+SQL);Graphic+Designer+%26+UI%2FUX+Lover;CS+Engineering+Student+%7C+AI+Specialization;Always+learning.+Always+creating." alt="Typing SVG" />
+  </p>
+</div>
 
-- I'm currently working on: Client websites & web applications [greencare](https://github.com/dalil2005/greencare_dz.git)
+---
 
-- 💬 Ask me about **PHP, JavaScript, SQL, WordPress, UI/UX, brand identity**
+### 🚀 About Me
 
-- 📫 How to reach me **zaki17083@gmail.com**
+I'm a passionate **Full-Stack Web Developer** and **Graphic Designer** currently studying Computer Science Engineering with a specialization in **Artificial Intelligence**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kaddour cherif zakaria dalil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kaddour cherif zakaria dalil" height="30" width="40" /></a>
-<a href="https://kaggle.com/dalilcherif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="dalilcherif" height="30" width="40" /></a>
-<a href="https://www.behance.net/zakizaki76" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="zakizaki76" height="30" width="40" /></a>
-</p>
+I love turning ideas into real digital products — from clean UI/UX designs to fully functional web applications.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- 🔭 Currently working on client projects at **[ONME Creative Agency](https://github.com/dalil2005/onme-web)** and **[GreenCare DZ](https://github.com/dalil2005/greencare_dz)**
+- 🌱 Deepening my skills in **AI**, modern web technologies, and advanced design systems
+- 💬 Ask me about **PHP, JavaScript, SQL, WordPress, UI/UX, Brand Identity**
+- 📫 Reach me at: **zaki17083@gmail.com**
+- 🌐 Portfolio: [kaddourcherifdalilzakaria.netlify.app](https://kaddourcherifdalilzakaria.netlify.app/)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dalil2005&show_icons=true&locale=en&layout=compact" alt="dalil2005" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dalil2005&show_icons=true&locale=en" alt="dalil2005" /></p>
+### 🛠️ Tech Stack & Tools
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dalil2005&" alt="dalil2005" /></p>
+<div align="center">
+
+**Languages**  
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**  
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+
+**Design & Tools**  
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+### 💼 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🟢 ONME Creative Agency</h3>
+      <p>Client websites & web applications for a creative agency.</p>
+      <a href="https://github.com/dalil2005/onme-web">🔗 Repository</a>
+    </td>
+    <td width="50%">
+      <h3>🌱 GreenCare DZ</h3>
+      <p>Client web application focused on green care solutions.</p>
+      <a href="https://github.com/dalil2005/greencare_dz">🔗 Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🎨 ClipPaint 2025</h3>
+      <p>Interactive painting / creative web tool built with JavaScript.</p>
+      <a href="https://github.com/dalil2005/ClipPaint2025">🔗 Repository</a>
+    </td>
+    <td width="50%">
+      <h3>📿 Niyah</h3>
+      <p>Beautiful Islamic website focused on clean UI/UX.</p>
+      <a href="https://github.com/dalil2005/niyah">🔗 Repository</a> • 
+      <a href="https://niyah.netlify.app/">Live Demo</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=dalil2005&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dalil2005&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dalil2005&theme=radical&hide_border=true&background=0D1117&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=AAAAAA" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dalil2005&theme=radical&no-frame=true&no-bg=false&margin-w=4" />
+</div>
+
+---
+
+### 🌐 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaddour-cherif-zakaria-dalil)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/zakizaki76)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/dalilcherif)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://kaddourcherifdalilzakaria.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaki17083@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=100&section=footer" width="100%"/>
+  <p>⭐️ From <a href="https://github.com/dalil2005">dalil2005</a></p>
+</div>
