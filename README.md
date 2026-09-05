@@ -22,6 +22,49 @@
 
 <br/>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=FF6B6B&center=true&vCenter=true&width=700&lines=Status%3A+Compiling...+please+wait+%E2%8F%B3;404%3A+Sleep+schedule+not+found;git+commit+-m+%22fixed+it+for+real+this+time%22;99+bugs+in+the+code%2C+99+bugs...;Turns+coffee+into+CSS+since+forever" alt="chaos typing svg" />
+</div>
+
+<br/>
+
+## 🎮 Achievements Unlocked
+
+<div align="center">
+
+| 🏆 Achievement | Status |
+|---|---|
+| Fixed a bug by adding a semicolon | ✅ Unlocked |
+| Fixed a bug by *removing* that same semicolon | ✅ Unlocked |
+| Said "it works on my machine" | ✅ Unlocked (daily) |
+| Centered a `div` on the first try | 🔒 Locked (impossible) |
+| Read the documentation before Stack Overflow | 🔒 Locked |
+| Survived Photoshop crashing mid-export | ✅ Unlocked (S-tier trauma) |
+
+</div>
+
+<br/>
+
+## 📈 Real-Time Vibe Check
+
+```
+Coffee.exe            ████████████████████████████████████████  ∞%
+Motivation            ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  14%
+"It's just a small fix"      ██████████████████████░░░░░░░░░░  turned into a 6hr refactor
+Design taste           ████████████████████████████████░░░░░░  92%
+Sleep schedule         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  ded
+Rizz with Git merge conflicts  ████░░░░░░░░░░░░░░░░░░░░░░░░░░░  low, we're working on it
+```
+
+<br/>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="320" alt="this is fine dev meme"/>
+  <p><sub>me, five minutes before a client deadline, discovering it's a WordPress site</sub></p>
+</div>
+
+<br/>
+
 ## 🧭 About Me
 
 ```yaml
@@ -125,6 +168,28 @@ I turn ideas into polished digital products — from clean UI/UX design systems 
     </td>
   </tr>
 </table>
+
+<br/>
+
+## 💻 Live Terminal Session (definitely real, don't ask questions)
+
+```bash
+zakaria@algeria:~$ whoami
+a full-stack dev held together by energy drinks and Ctrl+Z
+
+zakaria@algeria:~$ sudo apt-get install more-sleep
+E: Unable to locate package "more-sleep"
+E: Did you mean "more-deadlines"? (found 47 packages)
+
+zakaria@algeria:~$ git status
+On branch main
+Your commit messages are not up to date with your actual changes.
+  (use "git commit --amend" to lie about it more convincingly)
+
+zakaria@algeria:~$ ./deploy_to_production.sh --im-sure-this-time
+Deploying... 🚀
+Deployed. Praying now. 🙏
+```
 
 <br/>
 
